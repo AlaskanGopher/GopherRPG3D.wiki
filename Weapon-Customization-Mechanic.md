@@ -40,7 +40,8 @@ _* Is not a stat on all weapons._
 
 # Technical Information / Requirements
 **_These are not finalized!_**
-* Each joint of a part can have multiple additional parts/arms attached to them.
+* [BEYOND PROTOTYPE] Each joint of a part can have multiple additional parts/arms attached to them.
+* [BEYOND PROTOTYPE] Each part can be angled before/after attaching to a joint
 * ATK will be computed based on how many arms a weapon has (I.E. Bopples Two Bladed Sword Demonstration), and SPD stat.
 * Weapons that are 2H will slow SPD, but will double ATK (since STR will be doubled due to two hands).
 * SPD is computed from the STR stat divided by the # of parts.
