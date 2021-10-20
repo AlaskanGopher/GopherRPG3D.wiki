@@ -40,8 +40,14 @@ _* Is not a stat on all weapons._
 
 # Technical Information / Requirements
 **_These are not finalized!_**
+
+**CRAFTING:**
 * [BEYOND PROTOTYPE] Each joint of a part can have multiple additional parts/arms attached to them.
 * [BEYOND PROTOTYPE] Each part can be angled before/after attaching to a joint
+* Free-Form Placement for Crafting only for the Main Handle.
+* Parts dragged onto the Build section and not snapped to a previous part will return to inventory.
+
+**STATS:**
 * ATK will be computed based on how many arms a weapon has (I.E. Bopples Two Bladed Sword Demonstration), and SPD stat.
 * Weapons that are 2H will slow SPD, but will double ATK (since STR will be doubled due to two hands).
 * SPD is computed from the STR stat divided by the # of parts.
@@ -49,8 +55,4 @@ _* Is not a stat on all weapons._
 * PIER type weapons will have a hitbox of a narrow cylinder, length based on RNG. This weapon has average damage.
 * SHRP type weapons will have a hitbox of a wide cone, length based on RNG, but rather than damaging everyone in the hitbox, only attacks nearest enemies in that range. This weapon has average damage.
 * BLNT type weapons will have a rectangular hitbox, length based on RNG, but stops swinging on the first contact. This weapon has the highest damage.
-
-* Free-Form Placement for Crafting only for the Main Handle.
-* Parts dragged onto the Build section and not snapped to a previous part will return to inventory.
-
 ***
