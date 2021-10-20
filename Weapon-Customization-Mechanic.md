@@ -15,7 +15,11 @@ These Combinations can be used to make weapons such as:
 ***
 
 # Crafting Mechanic
-**Base Description:**
+**Base Description:** The Crafting Menu would consist of:
+1. A Inventory Tab: Shows all available parts that are present in your inventory.
+2. A Build Grid: Allows the player to Drag-and-Drop parts from the Inventory Tab, which then can be organized and placed on the Build grid, using a Snapping feature to connect parts.
+3. Zoom Buttons: For people who decide 100+ Blade long swords is a good idea.
+4. ?WIP Builds: If you do not have all the parts to complete your weapon, it will save a blueprint to resume crafting.
 
 ***
 
