@@ -30,7 +30,7 @@ These Combinations can be used to make weapons such as:
 | ATK | Attack [ATK] is the _computed_ damage number that the weapon will inflict on hit. |
 | BLK | Some weapons will come with Guards that can sometimes block damage. Block [BLK] represents a % of receiving no damage. |
 | RNG | From the handle to the longest point on your weapon will determine the Range [RNG] stat. Multiple range stats may be on your weapon if multiple length arms of your weapon are built. |
-| SPD | Speed [SPD] is the _computed_ stat that is based off the weapons length [RNG], players strength [STR], and the number of parts on your weapon.
+| SPD | Speed [SPD] is the _computed_ stat that is based off the players strength [STR], and the number of parts on your weapon.
 | PIER* | Pierce [PIER] Type for your weapon will allow you to damage all enemies in range on a linear path in front of your weapon. |
 | SHRP* | Sharp [SHRP] Type for your weapon will allow you to damage the closest enemies to you, from a wide angle in front of your enemies (angled AOE). |
 | BLNT* | Blunt [BLNT] Type for your weapon will allow you to damage the closest enemy in front of you, but has a higher ATK stat. |
