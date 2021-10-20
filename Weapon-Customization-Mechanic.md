@@ -1,14 +1,14 @@
 # Part Mechanics
-**Base Description: **
+**Base Description:**
 
 ***
 
 # Crafting Mechanic
-**Base Description: **
+**Base Description:**
 
 ***
 
 # Stat Mechanics
-**Base Description: **
+**Base Description:**
 
 ***
