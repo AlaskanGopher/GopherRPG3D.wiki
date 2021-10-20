@@ -50,4 +50,7 @@ _* Is not a stat on all weapons._
 * SHRP type weapons will have a hitbox of a wide cone, length based on RNG, but rather than damaging everyone in the hitbox, only attacks nearest enemies in that range. This weapon has average damage.
 * BLNT type weapons will have a rectangular hitbox, length based on RNG, but stops swinging on the first contact. This weapon has the highest damage.
 
+* Free-Form Placement for Crafting only for the Main Handle.
+* Parts dragged onto the Build section and not snapped to a previous part will return to inventory.
+
 ***
